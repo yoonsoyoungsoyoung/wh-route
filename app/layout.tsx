@@ -25,7 +25,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        data-debug="LAYOUT_OK"
+        className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen bg-[var(--bg-0)] text-[var(--text-0)]`}
       >
         {children}
       </body>
